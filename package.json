@@ -7,11 +7,21 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "stripe": "^19.1.0"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersarred/amazon-api-deploy.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/kersarred/amazon-api-deploy/issues"
+  },
+  "homepage": "https://github.com/kersarred/amazon-api-deploy#readme",
+  "description": ""
 }
